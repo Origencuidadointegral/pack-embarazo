@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pack Embarazo Origen: un regalo completo para futuras mamás con suelo pélvico, ecografía 5D, entrenamiento, drenaje, presoterapia y masaje perineal.">
+  <meta property="og:title" content="Pack Embarazo Origen">
+  <meta property="og:description" content="El regalo que acompaña el embarazo de verdad. Solicita una llamada y te explicamos cómo regalarlo.">
+  <meta property="og:image" content="assets/img/pack-embarazo-hero.png">
+  <title>Pack Embarazo · Origen Cuidado Integral</title>
+  <style>
+    @font-face {
+      font-family: "Almarose";
+      src: url("assets/fonts/Almarose-Light.otf") format("opentype");
+      font-weight: 300;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Almarose";
+      src: url("assets/fonts/Almarose-Medium.otf") format("opentype");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Almarose";
+      src: url("assets/fonts/Almarose-Bold copia.otf") format("opentype");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Almarose";
+      src: url("assets/fonts/Almarose-Extrabold.otf") format("opentype");
+      font-weight: 800;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --black: #000000;
+      --ink: #211c19;
+      --brown: #4b3c32;
+      --taupe: #b49f8b;
+      --beige: #dcd0c5;
+      --mist: #e5e6e1;
+      --paper: #fbfaf8;
+      --white: #ffffff;
+      --error: #8b2f22;
+      --max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Almarose", Arial, sans-serif;
+      font-weight: 300;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(251, 250, 248, 0.95);
+      border-bottom: 1px solid rgba(75, 60, 50, 0.12);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav {
+      width: min(100%, var(--max));
+      margin: 0 auto;
+      min-height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 12px 22px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .brand img {
+      height: 42px;
+      width: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      color: var(--brown);
+      font-size: 0.92rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 12px 20px;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      line-height: 1.1;
+      cursor: pointer;
+      transition: transform 180ms ease, background-color 180ms ease, border-color 180ms ease;
+    }
+
+    .button:hover {
+      transform: translateY(-1px);
+    }
+
+    .button-primary {
+      color: var(--white);
+      background: var(--brown);
+    }
+
+    .button-primary:hover {
+      background: var(--black);
+    }
+
+    .button-secondary {
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.72);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .button-secondary:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .button-light {
+      color: var(--brown);
+      border-color: rgba(75, 60, 50, 0.18);
+      background: var(--white);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 84svh;
+      display: grid;
+      align-items: center;
+      isolation: isolate;
+      color: var(--white);
+      overflow: hidden;
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      z-index: -2;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.58);
+      z-index: -1;
+    }
+
+    .hero-inner {
+      width: min(100%, var(--max));
+      margin: 0 auto;
+      padding: 88px 22px 78px;
+    }
+
+    .hero-copy {
+      max-width: 720px;
+    }
+
+    .kicker {
+      display: inline-flex;
+      color: var(--beige);
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 690px;
+      margin-bottom: 22px;
+      font-size: 4.35rem;
+      line-height: 0.98;
+      font-weight: 800;
+    }
+
+    .hero-lead {
+      max-width: 620px;
+      margin-bottom: 30px;
+      font-size: 1.22rem;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+
+    .hero-proof {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1px;
+      max-width: 660px;
+      background: rgba(255, 255, 255, 0.26);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+    }
+
+    .hero-proof span {
+      display: grid;
+      min-height: 82px;
+      align-content: center;
+      padding: 16px;
+      background: rgba(0, 0, 0, 0.28);
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.98rem;
+    }
+
+    .hero-proof strong {
+      display: block;
+      color: var(--white);
+      font-size: 1.32rem;
+      line-height: 1;
+      margin-bottom: 4px;
+      font-weight: 800;
+    }
+
+    .section {
+      padding: 92px 22px;
+    }
+
+    .section-tight {
+      padding-top: 58px;
+      padding-bottom: 58px;
+    }
+
+    .container {
+      width: min(100%, var(--max));
+      margin: 0 auto;
+    }
+
+    .section-head {
+      max-width: 760px;
+      margin-bottom: 42px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 12px;
+      color: var(--brown);
+      font-weight: 700;
+    }
+
+    h2 {
+      margin-bottom: 16px;
+      font-size: 2.55rem;
+      line-height: 1.08;
+      font-weight: 800;
+      color: var(--black);
+    }
+
+    .section-head p,
+    .lead {
+      font-size: 1.12rem;
+      color: rgba(33, 28, 25, 0.78);
+    }
+
+    .intro-band {
+      background: var(--white);
+      border-bottom: 1px solid rgba(75, 60, 50, 0.1);
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .intro-text p {
+      margin-bottom: 18px;
+      font-size: 1.16rem;
+      color: rgba(33, 28, 25, 0.78);
+    }
+
+    .quote-block {
+      border-left: 5px solid var(--taupe);
+      padding: 22px 0 22px 26px;
+      color: var(--brown);
+      font-size: 1.45rem;
+      line-height: 1.25;
+      font-weight: 700;
+    }
+
+    .mini-proof {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 32px;
+    }
+
+    .mini-proof div {
+      min-height: 120px;
+      padding: 18px;
+      border: 1px solid rgba(75, 60, 50, 0.14);
+      border-radius: 8px;
+      background: var(--paper);
+    }
+
+    .mini-proof strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--black);
+      font-size: 1.35rem;
+      line-height: 1;
+    }
+
+    .services {
+      background: var(--mist);
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .service-card {
+      min-height: 252px;
+      padding: 24px;
+      border: 1px solid rgba(75, 60, 50, 0.16);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    .service-card .num {
+      display: block;
+      margin-bottom: 28px;
+      color: var(--taupe);
+      font-weight: 800;
+      font-size: 1.7rem;
+    }
+
+    .service-card h3 {
+      margin-bottom: 10px;
+      color: var(--black);
+      font-size: 1.25rem;
+      line-height: 1.18;
+      font-weight: 800;
+    }
+
+    .service-card p {
+      margin-bottom: 0;
+      color: rgba(33, 28, 25, 0.74);
+    }
+
+    .gift-band {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    .gift-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 54px;
+      align-items: center;
+    }
+
+    .brand-mark {
+      width: min(420px, 100%);
+      margin: 0 auto;
+      opacity: 0.9;
+    }
+
+    .gift-band h2 {
+      color: var(--white);
+    }
+
+    .gift-band .eyebrow,
+    .gift-band p {
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .gift-list {
+      display: grid;
+      gap: 14px;
+      margin: 28px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .gift-list li {
+      padding: 16px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.18);
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .price {
+      background: var(--white);
+    }
+
+    .price-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .price-panel {
+      display: grid;
+      align-content: center;
+      padding: 34px;
+      border: 1px solid rgba(75, 60, 50, 0.14);
+      border-radius: 8px;
+      background: var(--paper);
+    }
+
+    .price-tag {
+      margin-bottom: 10px;
+      color: var(--black);
+      font-size: 4rem;
+      line-height: 1;
+      font-weight: 800;
+    }
+
+    .price-note {
+      color: rgba(33, 28, 25, 0.7);
+    }
+
+    .value-list {
+      display: grid;
+      gap: 12px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .value-list li {
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(75, 60, 50, 0.12);
+      color: rgba(33, 28, 25, 0.78);
+    }
+
+    .process {
+      background: var(--beige);
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .step {
+      min-height: 218px;
+      padding: 24px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.54);
+      border: 1px solid rgba(75, 60, 50, 0.14);
+    }
+
+    .step strong {
+      display: block;
+      margin-bottom: 28px;
+      color: var(--black);
+      font-size: 2rem;
+      line-height: 1;
+    }
+
+    .step h3 {
+      margin-bottom: 10px;
+      color: var(--black);
+      font-size: 1.18rem;
+      font-weight: 800;
+    }
+
+    .for-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .for-card {
+      padding: 22px;
+      border: 1px solid rgba(75, 60, 50, 0.14);
+      border-radius: 8px;
+      background: var(--white);
+    }
+
+    .for-card h3 {
+      margin-bottom: 10px;
+      color: var(--black);
+      font-size: 1.08rem;
+      font-weight: 800;
+    }
+
+    .for-card p {
+      margin: 0;
+      color: rgba(33, 28, 25, 0.72);
+      font-size: 0.98rem;
+    }
+
+    .contact {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.86fr 1.14fr;
+      gap: 36px;
+      align-items: start;
+    }
+
+    .contact h2 {
+      color: var(--white);
+    }
+
+    .contact p {
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .contact-details {
+      margin-top: 28px;
+      display: grid;
+      gap: 12px;
+      color: rgba(255, 255, 255, 0.86);
+    }
+
+    .contact-details a {
+      color: var(--white);
+      text-decoration-color: rgba(255, 255, 255, 0.38);
+      text-underline-offset: 4px;
+    }
+
+    .form-panel {
+      padding: 26px;
+      border-radius: 8px;
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .field {
+      margin-bottom: 14px;
+    }
+
+    .field label {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--brown);
+      font-weight: 700;
+      font-size: 0.94rem;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      min-height: 48px;
+      border: 1px solid rgba(75, 60, 50, 0.22);
+      border-radius: 6px;
+      background: var(--white);
+      color: var(--ink);
+      padding: 12px 13px;
+      outline: none;
+    }
+
+    .field textarea {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--brown);
+      box-shadow: 0 0 0 3px rgba(180, 159, 139, 0.25);
+    }
+
+    .field .error {
+      display: none;
+      margin-top: 6px;
+      color: var(--error);
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    .field.invalid .error {
+      display: block;
+    }
+
+    .consent {
+      display: grid;
+      grid-template-columns: 20px 1fr;
+      gap: 10px;
+      margin: 4px 0 18px;
+      color: rgba(33, 28, 25, 0.72);
+      font-size: 0.92rem;
+    }
+
+    .consent input {
+      width: 18px;
+      height: 18px;
+      margin: 2px 0 0;
+      accent-color: var(--brown);
+    }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .form-actions .button {
+      min-width: 210px;
+    }
+
+    .success {
+      display: none;
+      margin-top: 18px;
+      padding: 14px 16px;
+      border: 1px solid rgba(75, 60, 50, 0.16);
+      border-radius: 8px;
+      background: var(--mist);
+      color: var(--brown);
+      font-weight: 700;
+    }
+
+    .faq {
+      background: var(--paper);
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .faq-item {
+      border: 1px solid rgba(75, 60, 50, 0.14);
+      border-radius: 8px;
+      background: var(--white);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 20px 22px;
+      border: 0;
+      background: transparent;
+      color: var(--black);
+      text-align: left;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .faq-question span {
+      flex: 0 0 auto;
+      color: var(--taupe);
+      font-size: 1.45rem;
+      line-height: 1;
+    }
+
+    .faq-answer {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 180ms ease;
+    }
+
+    .faq-answer > div {
+      overflow: hidden;
+    }
+
+    .faq-answer p {
+      margin: 0;
+      padding: 0 22px 22px;
+      color: rgba(33, 28, 25, 0.76);
+    }
+
+    .faq-item.open .faq-answer {
+      grid-template-rows: 1fr;
+    }
+
+    footer {
+      padding: 44px 22px;
+      border-top: 1px solid rgba(75, 60, 50, 0.12);
+      background: var(--white);
+    }
+
+    .footer-inner {
+      width: min(100%, var(--max));
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      color: rgba(33, 28, 25, 0.72);
+      font-size: 0.95rem;
+    }
+
+    .footer-logo {
+      width: 190px;
+      flex: 0 0 auto;
+    }
+
+    .mobile-cta {
+      position: fixed;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      z-index: 45;
+      display: none;
+      box-shadow: 0 14px 38px rgba(0, 0, 0, 0.22);
+    }
+
+    .mobile-cta.show {
+      display: block;
+    }
+
+    .mobile-cta .button {
+      width: 100%;
+    }
+
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 980px) {
+      .nav-links a:not(.button) {
+        display: none;
+      }
+
+      h1 {
+        font-size: 3.3rem;
+      }
+
+      h2 {
+        font-size: 2.1rem;
+      }
+
+      .intro-grid,
+      .gift-grid,
+      .price-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-grid,
+      .steps {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .for-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .brand-mark {
+        max-width: 300px;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .nav {
+        min-height: 64px;
+        padding: 10px 16px;
+      }
+
+      .brand img {
+        height: 34px;
+      }
+
+      .nav-links .button {
+        min-height: 40px;
+        padding: 10px 13px;
+        font-size: 0.88rem;
+      }
+
+      .hero {
+        min-height: 78svh;
+      }
+
+      .hero-inner {
+        padding: 64px 16px 58px;
+      }
+
+      h1 {
+        font-size: 2.42rem;
+        line-height: 1.02;
+      }
+
+      .hero-lead {
+        font-size: 1.05rem;
+      }
+
+      .hero-proof {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .hero-proof span {
+        min-height: 92px;
+        padding: 12px 10px;
+        font-size: 0.84rem;
+      }
+
+      .hero-proof strong {
+        font-size: 1.18rem;
+      }
+
+      .section {
+        padding: 66px 16px;
+      }
+
+      .section-tight {
+        padding-top: 44px;
+        padding-bottom: 44px;
+      }
+
+      h2 {
+        font-size: 1.85rem;
+      }
+
+      .quote-block {
+        font-size: 1.18rem;
+        padding-left: 18px;
+      }
+
+      .mini-proof,
+      .service-grid,
+      .steps,
+      .for-grid,
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card,
+      .step {
+        min-height: auto;
+      }
+
+      .price-tag {
+        font-size: 3.15rem;
+      }
+
+      .form-panel {
+        padding: 18px;
+      }
+
+      .footer-inner {
+        display: grid;
+      }
+
+      body {
+        padding-bottom: 72px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Principal">
+      <a class="brand" href="#inicio" aria-label="Origen Cuidado Integral">
+        <img src="assets/img/COLOR-NEGRO.png" alt="Origen Cuidado Integral">
+      </a>
+      <div class="nav-links">
+        <a href="#incluye">Qué incluye</a>
+        <a href="#precio">Precio</a>
+        <a class="button button-primary" href="#contacto">Solicitar llamada</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <img class="hero-media" src="assets/img/pack-embarazo-hero.png" alt="Pack regalo para embarazada en un entorno cuidado">
+      <div class="hero-inner">
+        <div class="hero-copy reveal">
+          <span class="kicker">Pack Embarazo Origen</span>
+          <h1>El regalo que acompaña el embarazo de verdad</h1>
+          <p class="hero-lead">
+            Un pack integral para futuras mamás con valoración de suelo pélvico, ecografía 5D emocional, entrenamiento, drenaje, presoterapia y preparación perineal.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contacto">Quiero que me llaméis</a>
+            <a class="button button-secondary" href="https://wa.me/34652368670?text=Hola%20Origen%2C%20quiero%20informaci%C3%B3n%20del%20Pack%20Embarazo" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          </div>
+          <div class="hero-proof" aria-label="Datos clave del pack">
+            <span><strong>24</strong> sesiones de entrenamiento</span>
+            <span><strong>5D</strong> ecografía emocional</span>
+            <span><strong>515€</strong> pack completo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tight intro-band">
+      <div class="container intro-grid">
+        <div class="intro-text reveal">
+          <span class="eyebrow">Para amigas, familia o pareja</span>
+          <h2>Cuando no sabes qué regalar a una embarazada, regala cuidado profesional.</h2>
+          <p>
+            El Pack Embarazo está pensado para esas personas que quieren tener un detalle bonito, útil y con sentido. No es otro objeto más para el bebé: es un acompañamiento para la madre durante una etapa física y emocionalmente intensa.
+          </p>
+          <p>
+            En Origen Cuidado Integral lo organizamos como regalo compartido si venís varias personas, y os explicamos por teléfono cómo entregarlo y cómo adaptarlo a la semana de embarazo.
+          </p>
+        </div>
+        <div class="quote-block reveal">
+          “Un regalo para que ella también se sienta acompañada, cuidada y preparada.”
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="incluye">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Todo en un solo pack</span>
+          <h2>Servicios incluidos</h2>
+          <p>
+            Hemos reunido los servicios clave para cuidar el cuerpo de la futura mamá, ayudarle a moverse con seguridad y vivir momentos especiales durante el embarazo.
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <span class="num">01</span>
+            <h3>Valoración inicial de suelo pélvico</h3>
+            <p>Primera sesión para conocer su estado, resolver dudas y orientar el cuidado durante el embarazo.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="num">02</span>
+            <h3>Ecografía 5D emocional</h3>
+            <p>Un momento especial para ver la carita del bebé y vivir una experiencia familiar con alta carga emocional.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="num">03</span>
+            <h3>24 sesiones de entrenamiento grupal</h3>
+            <p>Ejercicio adaptado al embarazo, supervisado y enfocado en fuerza, movilidad, respiración y bienestar.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="num">04</span>
+            <h3>Masaje linfático manual</h3>
+            <p>Una sesión para ayudar a aliviar la sensación de pesadez y la retención de líquidos habitual en el embarazo.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="num">05</span>
+            <h3>5 sesiones de presoterapia</h3>
+            <p>Tratamiento complementario para favorecer el descanso de piernas y la sensación de ligereza.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="num">06</span>
+            <h3>Sesión de masaje perineal</h3>
+            <p>Enseñamos a la pareja cómo realizarlo para ayudar a liberar tensión en periné, vagina y pubis en la recta final.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section price" id="precio">
+      <div class="container price-grid">
+        <div class="price-panel reveal">
+          <span class="eyebrow">Precio transparente</span>
+          <div class="price-tag">515€</div>
+          <p class="price-note">
+            Pack completo. En la llamada os contamos opciones para regalarlo, comprarlo entre varias personas y coordinar la entrega.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contacto">Solicitar llamada</a>
+            <a class="button button-light" href="tel:+34652368670">Llamar ahora</a>
+          </div>
+        </div>
+        <div class="reveal">
+          <h2>Un regalo completo para cuidar toda la etapa</h2>
+          <p class="lead">
+            El pack reúne sesiones de valoración, entrenamiento, bienestar y preparación para que la futura mamá se sienta acompañada de forma profesional.
+          </p>
+          <ul class="value-list">
+            <li>Se puede regalar entre varias personas para que sea más cómodo organizarlo.</li>
+            <li>Os explicamos por teléfono cómo presentarlo como sorpresa o regalo familiar.</li>
+            <li>Adaptamos la planificación al momento del embarazo y a las necesidades de la futura mamá.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Cómo funciona</span>
+          <h2>De Instagram a regalo listo en tres pasos</h2>
+        </div>
+        <div class="steps">
+          <article class="step reveal">
+            <strong>1</strong>
+            <h3>Dejas tus datos</h3>
+            <p>Nos dices si quieres regalarlo o pedir información para ti, y en qué momento del embarazo está.</p>
+          </article>
+          <article class="step reveal">
+            <strong>2</strong>
+            <h3>Te llamamos</h3>
+            <p>Te explicamos el pack, resolvemos dudas y vemos cómo organizar el regalo o el inicio del programa.</p>
+          </article>
+          <article class="step reveal">
+            <strong>3</strong>
+            <h3>Lo dejamos preparado</h3>
+            <p>Coordinamos la entrega y la planificación para que la futura mamá pueda disfrutarlo sin complicaciones.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">A quién va dirigido</span>
+          <h2>Un pack para cuidar a la madre, no solo preparar la llegada del bebé.</h2>
+        </div>
+        <div class="for-grid">
+          <article class="for-card reveal">
+            <h3>Grupo de amigas</h3>
+            <p>Un regalo con valor real para una amiga embarazada que ya tiene ropa, canastilla y accesorios.</p>
+          </article>
+          <article class="for-card reveal">
+            <h3>Familia</h3>
+            <p>Una forma práctica de acompañarla en una etapa donde el cuerpo necesita atención profesional.</p>
+          </article>
+          <article class="for-card reveal">
+            <h3>Pareja</h3>
+            <p>Un gesto íntimo que también permite participar en la preparación perineal de la recta final.</p>
+          </article>
+          <article class="for-card reveal">
+            <h3>Futura mamá</h3>
+            <p>También puede solicitarlo ella misma si quiere sentirse guiada, fuerte y acompañada durante el embarazo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Solicita información</span>
+          <h2>Déjanos tus datos y te llamamos para explicarte el Pack Embarazo.</h2>
+          <p>
+            Te orientamos sin compromiso. Si es para regalar, dinos quién lo regala y en qué semana está la futura mamá para ayudarte a presentarlo de la forma más bonita.
+          </p>
+          <div class="contact-details">
+            <span>Origen Cuidado Integral · Manacor</span>
+            <a href="tel:+34652368670">+34 652 368 670</a>
+            <a href="https://www.origencuidadointegral.com" target="_blank" rel="noopener">www.origencuidadointegral.com</a>
+          </div>
+        </div>
+
+        <div class="form-panel reveal">
+          <form id="leadForm" novalidate>
+            <div class="form-row">
+              <div class="field" data-field="name">
+                <label for="name">Nombre</label>
+                <input id="name" name="name" type="text" autocomplete="name" required>
+                <span class="error">Indícanos tu nombre.</span>
+              </div>
+              <div class="field" data-field="phone">
+                <label for="phone">Teléfono</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+                <span class="error">Necesitamos un teléfono para llamarte.</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field" data-field="intent">
+                <label for="intent">Estoy interesada/o en</label>
+                <select id="intent" name="intent" required>
+                  <option value="">Seleccionar</option>
+                  <option>Regalarlo a una embarazada</option>
+                  <option>Comprarlo entre varias personas</option>
+                  <option>Solicitarlo para mí</option>
+                  <option>Resolver dudas antes de decidir</option>
+                </select>
+                <span class="error">Selecciona una opción.</span>
+              </div>
+              <div class="field" data-field="week">
+                <label for="week">Semana de embarazo</label>
+                <input id="week" name="week" type="text" placeholder="Ej. semana 22 o no lo sé">
+              </div>
+            </div>
+
+            <div class="field" data-field="message">
+              <label for="message">Cuéntanos algo más</label>
+              <textarea id="message" name="message" placeholder="Ej. somos 5 amigas y queremos regalarlo para un baby shower"></textarea>
+            </div>
+
+            <label class="consent">
+              <input id="consent" type="checkbox" required>
+              <span>Acepto que Origen Cuidado Integral me contacte para informarme sobre el Pack Embarazo.</span>
+            </label>
+
+            <div class="form-actions">
+              <button class="button button-primary" type="submit">Enviar por WhatsApp</button>
+              <a class="button button-light" href="tel:+34652368670">Prefiero llamar</a>
+            </div>
+            <div class="success" id="successMessage" role="status">
+              Perfecto. Se abrirá WhatsApp con tu mensaje preparado para enviarlo a Origen.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Preguntas frecuentes</span>
+          <h2>Dudas normales antes de regalarlo</h2>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">¿Desde qué semana puede empezar?<span>+</span></button>
+            <div class="faq-answer">
+              <div><p>Depende de cada caso y de cómo esté la futura mamá. En la llamada os preguntaremos la semana de embarazo y os orientaremos sobre el mejor momento para activar cada servicio.</p></div>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">¿Puede ser una sorpresa?<span>+</span></button>
+            <div class="faq-answer">
+              <div><p>Sí. Puede prepararse como regalo de grupo, baby shower o regalo familiar. Os ayudamos a explicarlo de forma bonita y clara para que la madre entienda todo lo que incluye.</p></div>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">¿Las sesiones son grupales?<span>+</span></button>
+            <div class="faq-answer">
+              <div><p>Las 24 sesiones de entrenamiento son grupales y adaptadas al embarazo. El resto de servicios incluidos son sesiones específicas según el servicio y la planificación.</p></div>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">¿Por qué no se compra directamente online?<span>+</span></button>
+            <div class="faq-answer">
+              <div><p>Porque es un pack sanitario y conviene confirmar el momento del embarazo, resolver dudas y explicar bien cómo se organiza. La llamada ayuda a evitar confusiones y mejora la experiencia de regalo.</p></div>
+            </div>
+          </article>
+          <article class="faq-item reveal">
+            <button class="faq-question" type="button">¿El masaje perineal lo hace la pareja?<span>+</span></button>
+            <div class="faq-answer">
+              <div><p>La sesión sirve para enseñar cómo realizarlo correctamente y de forma respetuosa en casa. El objetivo es ayudar a liberar tensión en la zona perineal en la recta final del embarazo.</p></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <img class="footer-logo" src="assets/img/negro-beige slogan.png" alt="Origen Cuidado Integral">
+      <div>
+        Origen Cuidado Integral · Fisioterapia, suelo pélvico y cuidado perinatal<br>
+        <a href="https://www.origencuidadointegral.com" target="_blank" rel="noopener">www.origencuidadointegral.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" id="mobileCta">
+    <a class="button button-primary" href="#contacto">Solicitar llamada</a>
+  </div>
+
+  <script>
+    document.querySelectorAll(".faq-question").forEach((button) => {
+      button.addEventListener("click", () => {
+        const item = button.closest(".faq-item");
+        const isOpen = item.classList.contains("open");
+        document.querySelectorAll(".faq-item").forEach((faqItem) => {
+          faqItem.classList.remove("open");
+          faqItem.querySelector(".faq-question span").textContent = "+";
+        });
+        if (!isOpen) {
+          item.classList.add("open");
+          button.querySelector("span").textContent = "−";
+        }
+      });
+    });
+
+    const form = document.getElementById("leadForm");
+    const successMessage = document.getElementById("successMessage");
+
+    function setInvalid(fieldId, invalid) {
+      const wrapper = document.querySelector(`[data-field="${fieldId}"]`);
+      if (wrapper) wrapper.classList.toggle("invalid", invalid);
+    }
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const intent = document.getElementById("intent").value.trim();
+      const week = document.getElementById("week").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const consent = document.getElementById("consent").checked;
+
+      setInvalid("name", !name);
+      setInvalid("phone", !phone);
+      setInvalid("intent", !intent);
+
+      if (!consent) {
+        document.getElementById("consent").focus();
+      }
+
+      const firstInvalid = form.querySelector(".field.invalid input, .field.invalid select");
+      if (!name || !phone || !intent || !consent) {
+        if (firstInvalid) firstInvalid.focus();
+        return;
+      }
+
+      const text = [
+        "Hola Origen, quiero información del Pack Embarazo.",
+        "",
+        `Nombre: ${name}`,
+        `Teléfono: ${phone}`,
+        `Interés: ${intent}`,
+        week ? `Semana de embarazo: ${week}` : "",
+        message ? `Mensaje: ${message}` : ""
+      ].filter(Boolean).join("\n");
+
+      successMessage.style.display = "block";
+      window.open(`https://wa.me/34652368670?text=${encodeURIComponent(text)}`, "_blank", "noopener");
+    });
+
+    form.querySelectorAll("input, select, textarea").forEach((field) => {
+      field.addEventListener("input", () => {
+        const wrapper = field.closest(".field");
+        if (wrapper) wrapper.classList.remove("invalid");
+      });
+    });
+
+    const mobileCta = document.getElementById("mobileCta");
+    const contactSection = document.getElementById("contacto");
+    let contactVisible = false;
+
+    function updateMobileCta() {
+      const shouldShow = window.innerWidth <= 680 && window.scrollY > 420 && !contactVisible;
+      mobileCta.classList.toggle("show", shouldShow);
+    }
+
+    const ctaObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        contactVisible = entry.isIntersecting;
+        updateMobileCta();
+      });
+    }, { threshold: 0.2 });
+
+    ctaObserver.observe(contactSection);
+    window.addEventListener("scroll", updateMobileCta, { passive: true });
+    window.addEventListener("resize", updateMobileCta);
+    updateMobileCta();
+  </script>
+</body>
+</html>

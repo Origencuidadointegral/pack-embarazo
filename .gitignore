@@ -1,0 +1,20 @@
+# Archivos locales del editor / sesión
+.claude/
+.vscode/
+.idea/
+
+# Servidor local (no se sube)
+server.ps1
+
+# Carpetas y archivos generados
+deploy/
+*.zip
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs y temporales
+*.log
+*.tmp
